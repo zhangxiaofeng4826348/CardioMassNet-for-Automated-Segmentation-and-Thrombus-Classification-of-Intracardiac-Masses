@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+pandas
+openpyxl
+Pillow
+SimpleITK
+matplotlib
+opencv-python
