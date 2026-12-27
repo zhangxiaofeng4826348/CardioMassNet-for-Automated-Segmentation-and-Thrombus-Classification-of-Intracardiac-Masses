@@ -36,7 +36,7 @@ def calculate_iou(predicted, target):
 
 def train_net(train_image_folder, train_mask_folder, val_image_folder, val_mask_folder,
               label_file, output_dir="out", epochs=150, batch_size=12,
-              alpha=0.1, lr=3.5e-4, weight_decay=1e-5):
+              alpha=0.2, lr=3.5e-4, weight_decay=1e-5):
     train_dataset = CustomDataset(train_image_folder, train_mask_folder, label_file)
     val_dataset = CustomDataset(val_image_folder, val_mask_folder, label_file)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -165,7 +165,7 @@ def parse_args():
     p.add_argument("--output-dir", default="out")
     p.add_argument("--epochs", type=int, default=150)
     p.add_argument("--batch-size", type=int, default=12)
-    p.add_argument("--alpha", type=float, default=0.1)
+    p.add_argument("--alpha", type=float, default=0.2)
     p.add_argument("--lr", type=float, default=3.5e-4)
     return p.parse_args()
 
