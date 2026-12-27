@@ -1,6 +1,6 @@
 # CardioMassNet
 
-Source code for **CardioMassNet**, a multitask deep-learning framework for automated segmentation of intracardiac masses on transthoracic echocardiography and binary classification of thrombus versus non-thrombus.
+Source code for **CardioMassNet**, a multitask deep-learning framework for automated segmentation of intracardiac masses on echocardiographic images and binary classification of thrombus versus non-thrombus.
 
 ## Repository scope
 
@@ -102,4 +102,4 @@ Please cite the associated CardioMassNet manuscript once bibliographic details a
 
 ## License
 
-No software license has been assigned in this prepared package. The authors should select an appropriate open-source license before public release.
+This project is licensed under the MIT License. See LICENSE for details.
