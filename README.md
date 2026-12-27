@@ -20,7 +20,7 @@ CardioMassNet uses a U-Net-style encoder-decoder with skip connections. Global m
 - Scheduler: cosine annealing
 - Segmentation loss: Dice loss
 - Classification loss: cross-entropy loss
-- Multitask weighting: `0.1 * classification_loss + 0.9 * segmentation_loss`
+- Multitask weighting: `0.2 * classification_loss + 0.8 * segmentation_loss`
 
 ## Installation
 
